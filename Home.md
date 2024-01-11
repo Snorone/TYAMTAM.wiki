@@ -9,7 +9,7 @@ We on CineWave hope you enjoy your movie
 
 
 ## Here you can search your favorite movie?
-With our movie database you can find your favorite and maybe discovery someting new! 
+With our movie database you can find your favorite and maybe discovery something new! 
 
 ## And generat a random movie for the family
 Random between 200 top rated movies.
