@@ -11,3 +11,7 @@ Vi bestämde oss för en Api Movie Database. Efter ett lätt skiss och uppdelade
 # Tobias
 
 Jag och Ton blev ansvariga för Javascripten där jag skulle göra fetch funktionen och Ton blev ansvarig för display-funktionerna. Vi satt till en början tillsammans och gjorde de olika funktionerna men när vi sedan satt och jobbade var för sig blev det svårare att få funktionerna att fungera så vi gjorde lite dubbelt jobb kan man säga. När gruppen sedan träffades igen så fick vi hitta lite andra uppgifter då många av oss satt och jobbade i samma filer vilket skapade konflikter. Jag tog på mig att skapa en hamburgermeny istället så fick Ton göra resten av javascripten själv. Jag ville göra hamburgermeny utan javascript och var då tvungen att jobba med css filen vilket också skapade konflikter. Vi löste det genom att göra separata css filer som vi sedan kopierade in i huvud cssfilen. 
+
+# Ton
+
+Jag tog ansvaret för att skapa olika funktioner i javascript så som display movies informationer och när användare söker på specifika filmer och personer.  Det blev lite konflikt med Tobias som också har ansvaret för att hantera api och skapa fetch funktioner. Vi kommer överens om att jag skulle ta över hela javascripten biten och Tobias skulle  fokusera på att skapa hamburgare meny. Vid slutet av projektet så jobbade jag med att finslipa css style i båda mobile first och i desktop mode.
