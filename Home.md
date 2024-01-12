@@ -16,7 +16,7 @@ Random between 200 top rated movies.
 
 
 
-## We also provide you with call center and e-mail.
+## We also provide you with a call center and e-mail.
 We want you to feel happy with the decision
 
 
