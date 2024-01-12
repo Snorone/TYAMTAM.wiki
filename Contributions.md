@@ -15,3 +15,8 @@ Jag och Ton blev ansvariga för Javascripten där jag skulle göra fetch funktio
 # Ton
 
 Jag tog ansvaret för att skapa olika funktioner i javascript så som display movies informationer och när användare söker på specifika filmer och personer.  Det blev lite konflikt med Tobias som också har ansvaret för att hantera api och skapa fetch funktioner. Vi kommer överens om att jag skulle ta över hela javascripten biten och Tobias skulle  fokusera på att skapa hamburgare meny. Vid slutet av projektet så jobbade jag med att finslipa css style i båda mobile first och i desktop mode.
+
+# Melker 
+
+Jag blev tilldelad rollen att ordna darkmode funktionen och få den att fungera på samtliga sidor. Jag jobbade i JS, CSS och lite i HTMl-filerna för att åstadkomma det. Fick även ansvar för att koda HTML och CSS delen för Contact sidan för mobilen. Jag har varit med i publicering av github vart jag jobbade i min egna branch för att sedan mergat till Main branchen. 
+
