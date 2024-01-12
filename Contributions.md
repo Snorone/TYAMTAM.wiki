@@ -20,6 +20,6 @@ Jag tog ansvaret för att skapa olika funktioner i javascript så som display mo
 
 Jag blev tilldelad rollen att ordna darkmode funktionen och få den att fungera på samtliga sidor. Jag jobbade i JS, CSS och lite i HTMl-filerna för att åstadkomma det. Fick även ansvar för att koda HTML och CSS delen för Contact sidan för mobilen. Jag har varit med i publicering av github vart jag jobbade i min egna branch för att sedan mergat till Main branchen. 
 
-#André
+# André
 
 Jag fick uppgiften att vara ansvarig för HTML-dokumenten. Jag skapade sidor och infogade nödvändiga taggar, och strukturerade upp HTML för att bygga upp ett skelett utifrån mockupen och få element att fungera med CSS och Javascript. Med ambitionen att få en snygg och tydligt övergripande kod. Jag skapade även en hamburgarmeny, men vi valde att i slutändan använda Tobias version.
