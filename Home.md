@@ -22,4 +22,3 @@ We want you to feel happy with the decision
 
 Link to figma mockup: https://www.figma.com/file/aQ5bNwT3EBfWBYDGzrYjFy/TYAMTAM-Mockup?type=design&node-id=0%3A1&mode=design&t=g1Zw7rfk5iC72PiN-1 <br>
 Link to figma design: https://www.figma.com/file/t83j9Y6XU0lA7GcjKbMaHu/Design?type=design&node-id=0%3A1&mode=design&t=d9ascPZw6gGRfGgt-1<br>
-Link to document: 
